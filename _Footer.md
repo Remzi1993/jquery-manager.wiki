@@ -1,0 +1,1 @@
+# Looking for latest version? [Dowload](https://downloads.wordpress.org/plugin/jquery-manager.zip) from wp.org
