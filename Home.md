@@ -1,1 +1,1 @@
-Welcome to the jquery-manager wiki!
+Welcome to the jQuery Manager (WordPress plugin) wiki!
